@@ -1,0 +1,15 @@
+{
+  "name": "kinetic-buttons",
+  "version": "1.0.0",
+  "description": "Animated, controllable, zero-dependency buttons: download, upload, delete, share, copy, send, save — with sound, themes, RTL and real progress.",
+  "type": "module",
+  "main": "kinetic-buttons.js",
+  "module": "kinetic-buttons.js",
+  "types": "kinetic-buttons.d.ts",
+  "unpkg": "kinetic-buttons.global.js",
+  "exports": { ".": { "types": "./kinetic-buttons.d.ts", "import": "./kinetic-buttons.js" }, "./global": "./kinetic-buttons.global.js" },
+  "files": ["kinetic-buttons.js", "kinetic-buttons.global.js", "kinetic-buttons.d.ts", "KineticButton.tsx", "README.md", "AI-GUIDE.md"],
+  "sideEffects": true,
+  "keywords": ["button", "animation", "ui", "download", "upload", "delete", "share", "rtl", "vanilla"],
+  "license": "MIT"
+}
